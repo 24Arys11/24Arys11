@@ -16,7 +16,7 @@
 
 \usepackage[utf8]{inputenc}
 
-\usepackage[margin=0.45in]{geometry}
+\usepackage[margin=0.4in]{geometry}
 \pagenumbering{gobble}
 
 \usepackage{graphicx}
@@ -82,13 +82,13 @@
 [\titlerule]
 
 \titlespacing{\section}
-{0em}{0.5em}{0.4em}
+{0em}{0.42em}{0.34em}
 
 % -------------------------------------------------------------- CUSTOMIZING THE ENTRIES --------------------------------------------------------------
 
 \newcommand{\entry}[5]	% 1. time, 2. place, 3. role, 4. institution, 5. description
 {
-\vspace{0.05em}
+\vspace{0em}
 \normalsize
 \uline{\textbf{#3} \hfill at \textit{#4}}\\
 \noindent
@@ -101,13 +101,13 @@
 \hfill
 \begin{minipage}{0.88\textwidth}
 	#5
-	\vspace{0.4em}
+	\vspace{0.15em}
 \end{minipage}
 }
 
 \newcommand{\idea}
 {
-\vspace{0.2em}
+\vspace{0.02em}
 \noindent
 \normalsize
 \\ \ding{224}
@@ -117,26 +117,26 @@
 
 \newcommand{\project}[3]		% 1. name, 2. link, 3. description
 {
-\vspace{0.15em}
+\vspace{0.05em}
 \noindent
 \normalsize
-\ding{224} \href{#2}{\uline{#1:}}#3
+\ding{224} \href{#2}{\uline{#1:}}\hspace{0.28em}#3
 }
 
 % -------------------------------------------------------------- CUSTOMIZING THE SKILL ENTRIES --------------------------------------------------------------
 
 \newcommand{\skillclass}[2]		% 1. name, 2. description
 {
-\vspace{0.15em}
+\vspace{0em}
 \noindent
-\begin{minipage}{0.19\textwidth}
+\begin{minipage}{0.185\textwidth}
 \raggedright
 \normalsize
 \texttt{#1} \hfill \texttt{:}
 \end{minipage}
 \hfill
 \noindent
-\begin{minipage}{0.78\textwidth}
+\begin{minipage}{0.795\textwidth}
 \raggedright
 \normalsize
 #2
@@ -146,7 +146,7 @@
 
 \newcommand{\skill}[1]			% 1. name
 {
-\emph{#1} \quad \quad
+\emph{#1}\hspace{0.55em}%
 }
 
 \newcommand{\lang}[2]			% 1. language, 2. level
